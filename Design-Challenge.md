@@ -1,6 +1,4 @@
 # Buurtkrant Buurtcampus
-
-## Desig Challenge
 ...
 
 ## Resources
