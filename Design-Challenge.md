@@ -2,7 +2,8 @@
 ...
 
 ## Resources
-[Design](...)  
+###Design###
+[Buurtcampus huisstijlhandboek](https://github.com/fdnd-agency/buurtcampuskrant/blob/main/design/BC%20-%20Buurtcampus%20huisstijlhandboek.pdf)
 [Content](...)
 
 ## Studentenwerk
