@@ -22,23 +22,21 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+| Jasin |	[repository](...)  |	[live site](...) |
+| Anass |	[repository](...)  |	[live site](...) |
+| Kevin |	[repository](...)  |	[live site](...) |
+| Tin |	[repository](...)  |	[live site](...) |
+| Khitam |	[repository](...)  |	[live site](...) |
+| Caitlin |	[repository](...)  |	[live site](...) |
+| Sven |	[repository](...)  |	[live site](...) |
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Rick
+* Akiko
+* Jules
 
- 
-
+[repository](https://github.com/fdnd-agency/buurtcampuskrant)  
+[live site](...)
 
 
