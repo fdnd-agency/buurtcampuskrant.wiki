@@ -27,7 +27,7 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 | Kevin |	[repository](https://github.com/toasterbath0758/the-client-website)  |	[live site](https://toasterbath0758.github.io/the-client-website/) |
 | Tin |	[repository](https://github.com/WebTins/the-client-website)  |	[live site](https://webtins.github.io/the-client-website/) |
 | Khitam |	[repository](https://github.com/khiettt/the-client-website)  |	[live site](https://khiettt.github.io/the-client-website/) |
-| Caitlin |	[repository](...)  |	[live site](...) |
+| Caitlin |	[repository](https://github.com/Caitlin-fdnd/the-client-website)  |	[live site](...) |
 | Sven |	[repository](https://github.com/Svenvandijk22/the-client-website)  |	[live site](https://svenvandijk22.github.io/the-client-website/) |
 
 **Sprint 14: Lose Your Head**  
