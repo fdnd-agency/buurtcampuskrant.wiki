@@ -25,10 +25,10 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 | Jasin |	[repository](https://github.com/JasinAhmed/all-human-accessible-website)  |	[live site}(https://jasinahmed.github.io/all-human-accessible-website/) |
 | Anass |	[repository](https://github.com/Anass-KH/all-human-accessible-website)  |	[live site](https://anass-kh.github.io/all-human-accessible-website/) |
 | Kevin |	[repository](https://github.com/toasterbath0758/all-human-accessible-website)  |	[live site](https://toasterbath0758.github.io/the-client-website/) |
-| Tin |	[repository](https://github.com/WebTins/the-client-website)  |	[live site](https://webtins.github.io/the-client-website/) |
-| Khitam |	[repository](https://github.com/khiettt/the-client-website)  |	[live site](https://khiettt.github.io/the-client-website/) |
-| Caitlin |	[repository](https://github.com/Caitlin-fdnd/the-client-website)  |	[live site](...) |
-| Sven |	[repository](https://github.com/Svenvandijk22/the-client-website)  |	[live site](https://svenvandijk22.github.io/the-client-website/) |
+| Tin |	[repository](https://github.com/WebTins/all-human-accessible-website)  |	[live site](https://webtins.github.io/all-human-accessible-website/) |
+| Khitam |	[repository](https://github.com/khiettt/all-human-accessible-website)  |	[live site](https://khiettt.github.io/all-human-accessible-website/) |
+| Caitlin |	[repository](https://github.com/Caitlin-fdnd/all-human-accessible-website)  |	[live site](...) |
+| Sven |	[repository](https://github.com/Svenvandijk22/all-human-accessible-website)  |	[live site](https://svenvandijk22.github.io/all-human-accessible-website/) |
 
 **Sprint 14: Lose Your Head**  
 
