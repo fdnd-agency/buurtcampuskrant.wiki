@@ -22,9 +22,9 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Jasin |	[repository](https://github.com/JasinAhmed/Sprint-02---The-Client)  |	[live site](https://jasinahmed.github.io/Sprint-02---The-Client/) |
-| Anass |	[repository](https://github.com/Anass-KH/the-client-website)  |	[live site](https://anass-kh.github.io/the-client-website/) |
-| Kevin |	[repository](https://github.com/toasterbath0758/the-client-website)  |	[live site](https://toasterbath0758.github.io/the-client-website/) |
+| Jasin |	[repository](https://github.com/JasinAhmed/all-human-accessible-website)  |	[live site}(https://jasinahmed.github.io/all-human-accessible-website/) |
+| Anass |	[repository](https://github.com/Anass-KH/all-human-accessible-website)  |	[live site](https://anass-kh.github.io/all-human-accessible-website/) |
+| Kevin |	[repository](https://github.com/toasterbath0758/all-human-accessible-website)  |	[live site](https://toasterbath0758.github.io/the-client-website/) |
 | Tin |	[repository](https://github.com/WebTins/the-client-website)  |	[live site](https://webtins.github.io/the-client-website/) |
 | Khitam |	[repository](https://github.com/khiettt/the-client-website)  |	[live site](https://khiettt.github.io/the-client-website/) |
 | Caitlin |	[repository](https://github.com/Caitlin-fdnd/the-client-website)  |	[live site](...) |
