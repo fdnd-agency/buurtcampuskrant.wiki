@@ -16,6 +16,12 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 
 [Krant API Endpoint](https://fdnd-agency.directus.app/items/buurtcampuskrant_stories)
 
+### Links
+[repository](https://github.com/fdnd-agency/buurtcampuskrant)  
+[live site](https://buurtcampuskrant.dev.fdnd.nl/)
+
+
+<!--
 ## Studentenwerk
 
 **Sprint 2: The Client**  
@@ -35,8 +41,7 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 * Rick
 * Akiko
 * Jules
+-->
 
-[repository](https://github.com/fdnd-agency/buurtcampuskrant)  
-[live site](...)
 
 
