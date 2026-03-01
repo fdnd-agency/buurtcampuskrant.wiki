@@ -25,10 +25,15 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 
 ## Studentenwerk
 
+**Semester 1 - The Static Web**  
 
-|  |  |  |  |  | 
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
 | Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
+
+
+**Semester 3 - Workflow, Tooling & Frameworks**  
+
 
 
 **Sprint 2: The Client**  
