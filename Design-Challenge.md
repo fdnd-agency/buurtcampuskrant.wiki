@@ -31,12 +31,7 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 | :----- | :----- | :----- | :----- | :----- |
 | Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
 
-
-**Semester 3 - Workflow, Tooling & Frameworks**  
-
-
-
-**Sprint 2: The Client**  
+Sprint 2: The Client
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
@@ -48,12 +43,20 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 | Caitlin |	[repository](https://github.com/Caitlin-fdnd/all-human-accessible-website)  |	[live site](...) |
 | Sven |	[repository](https://github.com/Svenvandijk22/all-human-accessible-website)  |	[live site](https://svenvandijk22.github.io/all-human-accessible-website/) |
 
-**Sprint 14: Lose Your Head**  
+
+
+
+**Semester 3 - Workflow, Tooling & Frameworks**  
+
+Sprint 14: Lose Your Head
 
 * Rick
 * Akiko
 * Jules
--->
+
+
+
+
 
 
 
