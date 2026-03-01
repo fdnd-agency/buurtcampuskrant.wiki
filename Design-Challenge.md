@@ -26,7 +26,7 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 ## Studentenwerk
 
 
-|  |  |  | 
+|  |  |  |  |  | 
 | :--- | :--- | :--- | :--- | :--- |
 | Naam | [Repo sprint 2] | [Repo sprint 3] | [Repo sprint 4] | [Repo sprint 5] |
 
