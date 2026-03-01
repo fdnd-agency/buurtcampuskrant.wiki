@@ -29,7 +29,7 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Jasin |	[repository](https://github.com/JasinAhmed/all-human-accessible-website)  |	[live site}(https://jasinahmed.github.io/all-human-accessible-website/) |
+| Jasin |	[repository](https://github.com/JasinAhmed/all-human-accessible-website)  |	[live site](https://jasinahmed.github.io/all-human-accessible-website/) |
 | Anass |	[repository](https://github.com/Anass-KH/all-human-accessible-website)  |	[live site](https://anass-kh.github.io/all-human-accessible-website/) |
 | Kevin |	[repository](https://github.com/toasterbath0758/all-human-accessible-website)  |	[live site](https://toasterbath0758.github.io/the-client-website/) |
 | Tin |	[repository](https://github.com/WebTins/all-human-accessible-website)  |	[live site](https://webtins.github.io/all-human-accessible-website/) |
