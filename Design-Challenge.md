@@ -23,7 +23,6 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 [Dev site](https://buurtcampuskrant.dev.fdnd.nl/)
 
 
-<!--
 ## Studentenwerk
 
 **Sprint 2: The Client**  
