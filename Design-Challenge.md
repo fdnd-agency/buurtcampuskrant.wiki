@@ -5,7 +5,7 @@ Het doel is gemeenschap op te bouwen, HvA netwerk en betrokkenheid te vergroten 
 
 Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Amsterdam.
 
-[Project board](https://github.com/orgs/fdnd-agency/projects/80)
+[Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/80)
 
 ## Resources
 ### Design
@@ -14,7 +14,9 @@ Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Ams
 ### Content
 [Content krant](https://www.dropbox.com/scl/fo/xsirpyfyrki23vl2culln/AKNkl6azKsg98qUhEXJV00U?rlkey=s8qz8ugnuxyd6gr8mrcbmfw0d&dl=0)  
 
-[Krant API Endpoint](https://fdnd-agency.directus.app/items/buurtcampuskrant_stories)
+Directus API Endpoints  
+https://fdnd-agency.directus.app/items/buurtcampuskrant_stories  
+https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 
 ### Links
 [repository](https://github.com/fdnd-agency/buurtcampuskrant)  
