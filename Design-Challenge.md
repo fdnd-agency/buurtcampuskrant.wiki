@@ -46,6 +46,15 @@ https://fdnd-agency.directus.app/admin/content/buurtcampuskrant_categories
 | Caitlin | [Sprint 2](https://github.com/Caitlin-fdnd/the-client-website) | [Sprint 3](https://github.com/Caitlin-fdnd/all-human-accessible-website) | [Sprint 4](https://github.com/Caitlin-fdnd/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Caitlin-fdnd/fix-the-flow-interactive-website) |
 | Sven | [Sprint 2](https://github.com/Svenvandijk22/the-client-website) | [Sprint 3](https://github.com/Svenvandijk22/all-human-accessible-website) | [Sprint 4](https://github.com/Svenvandijk22/look-and-feel-corporate-identity) | [Sprint 5](https://github.com/Svenvandijk22/fix-the-flow-interactive-website) |
 
+**Semester 2 - Data-Driven Web**
+
+| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Emre | ... | ... | ... | ... |
+| Isaac | ... | ... | ... | ... |
+| Oumaima | ... | ... | ... | ... |
+| Mete | ... | ... | ... | ... |
+| Ke | ... | ... | ... | ... |
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
