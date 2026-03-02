@@ -7,6 +7,15 @@ Het doel is gemeenschap op te bouwen, HvA netwerk en betrokkenheid te vergroten 
 
 [Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/80)
 
+## Epics semester 2
+
+### Filteren & zoeken
+Ontwerp en ontwikkel een filter- en zoekfunctie van nieuwsberichten uit de verschillende wijken.
+
+### Archief
+Ontwerp en ontwikkel het archief van niet actuele nieuwsberichten.
+
+
 ## Resources
 ### Design
 [Buurtcampus huisstijlhandboek](https://github.com/fdnd-agency/buurtcampuskrant/blob/main/design/BC%20-%20Buurtcampus%20huisstijlhandboek.pdf)
