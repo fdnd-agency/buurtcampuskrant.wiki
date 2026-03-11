@@ -53,7 +53,6 @@ https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
 | Emre | ... | ... | ... | ... |
 | Isaac | ... | ... | ... | ... |
 | Oumaima | ... | ... | ... | ... |
-| Mete | ... | ... | ... | ... |
 | Semih | ... | ... | ... | ... |
 | Mete | ... | ... | ... | ... |
 | Khitam | ... | ... | ... | ... |
