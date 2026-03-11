@@ -54,7 +54,6 @@ https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
 | Isaac | ... | ... | ... | ... |
 | Oumaima | ... | ... | ... | ... |
 | Mete | ... | ... | ... | ... |
-| Ke | ... | ... | ... | ... |
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
