@@ -51,11 +51,12 @@ https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
 
 | Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Emre | ... | ... | ... | ... |
-| Isaac | ... | ... | ... | ... |
-| Oumaima | ... | ... | ... | ... |
-| Semih | ... | ... | ... | ... |
-| Mete | ... | ... | ... | ... |
+| Emre | [Sprint 8](https://github.com/EmreBahar0912/server-side-rendering-server-side-website) | ... | ... | ... |
+| Isaac | [Sprint 8](https://github.com/IsaacEswa/server-side-rendering-server-side-website) | ... | ... | ... |
+| Mete | [Sprint 8](https://github.com/Mete2004/server-side-rendering-server-side-website) | ... | ... | ... |
+| Oumaima | [Sprint 8](https://github.com/meemo99/server-side-rendering-server-side-website) | ... | ... | ... |
+| Semih | [Sprint 8](https://github.com/Hexterty46/server-side-rendering-server-side-website) | ... | ... | ... |
+
 
 
 **Semester 3 - Workflow, Tooling & Frameworks**  
