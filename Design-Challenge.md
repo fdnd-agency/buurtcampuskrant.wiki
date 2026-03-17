@@ -25,6 +25,7 @@ Ontwerp en ontwikkel het archief van niet actuele nieuwsberichten.
 
 Directus API Endpoints  
 https://fdnd-agency.directus.app/items/buurtcampuskrant_stories  
+https://fdnd-agency.directus.app/items/buurtcampuskrant_stories_comments   
 https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
 
 ### Release candidate
