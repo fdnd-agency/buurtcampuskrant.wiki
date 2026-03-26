@@ -24,11 +24,11 @@ Ontwerp en ontwikkel het archief van niet actuele nieuwsberichten.
 [Content krant](https://www.dropbox.com/scl/fo/xsirpyfyrki23vl2culln/AKNkl6azKsg98qUhEXJV00U?rlkey=s8qz8ugnuxyd6gr8mrcbmfw0d&dl=0)  
 
 Directus API Endpoints  
-https://fdnd-agency.directus.app/items/buurtcampuskrant_stories  
-https://fdnd-agency.directus.app/items/buurtcampuskrant_stories_comments   
-https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
-https://fdnd-agency.directus.app/items/buurtcampuskrant_users
-https://fdnd-agency.directus.app/items/buurtcampuskrant_saved_stories
+- https://fdnd-agency.directus.app/items/buurtcampuskrant_stories  
+- https://fdnd-agency.directus.app/items/buurtcampuskrant_stories_comments   
+- https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
+- https://fdnd-agency.directus.app/items/buurtcampuskrant_users
+- https://fdnd-agency.directus.app/items/buurtcampuskrant_saved_stories
 
 ### Release candidate
 [Repository](https://github.com/fdnd-agency/buurtcampuskrant)  
