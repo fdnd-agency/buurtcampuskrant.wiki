@@ -27,6 +27,8 @@ Directus API Endpoints
 https://fdnd-agency.directus.app/items/buurtcampuskrant_stories  
 https://fdnd-agency.directus.app/items/buurtcampuskrant_stories_comments   
 https://fdnd-agency.directus.app/items/buurtcampuskrant_categories
+https://fdnd-agency.directus.app/items/buurtcampuskrant_users
+https://fdnd-agency.directus.app/items/buurtcampuskrant_saved_stories
 
 ### Release candidate
 [Repository](https://github.com/fdnd-agency/buurtcampuskrant)  
