@@ -5,8 +5,6 @@ Het doel is gemeenschap op te bouwen, HvA netwerk en betrokkenheid te vergroten 
 
 **Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Amsterdam.**
 
-[Project board (jaar 2)](https://github.com/orgs/fdnd-agency/projects/80)
-
 ## Epics
 
 ### Filteren & zoeken
@@ -15,6 +13,7 @@ Ontwerp en ontwikkel een filter- en zoekfunctie van nieuwsberichten uit de versc
 ### Archief
 Ontwerp en ontwikkel het archief van niet actuele nieuwsberichten.
 
+[Project board](https://github.com/orgs/fdnd-agency/projects/80)
 
 ## Resources
 ### Design
