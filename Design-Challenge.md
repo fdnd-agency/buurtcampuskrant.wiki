@@ -3,6 +3,13 @@ De Buurtcampuskrant is bedoeld om bewoners, wijkpartners, studenten en medewerke
 
 Het doel is gemeenschap op te bouwen, HvA netwerk en betrokkenheid te vergroten en de diverse initiatieven binnen de Buurtcampus zichtbaar te maken. Daarmee willen we de weg van bewoners, wijkpartners, studenten, docenten en andere HvA medewerkers naar de Buurtcampus makkelijker maken en vergroten. 
 
+Het project draait ondertussen al een aantal semesters bij FDND en dit jaar (2026) willen we toe werken naar een echte goed werkende live website. Het is niet persé het doel dat alle wensen dan terug te vinden zijn in de live website, maar dat wat er is moet goed werken!
+
+De aankondiging in de papierenkrant is al gedaan 📢 
+
+<img width="825" height="369" alt="image" src="https://github.com/user-attachments/assets/ebda22d2-e865-4a52-9b3a-7a59822d83b3" />
+
+
 **Design Challenge: ontwerp en ontwikkel de digitale krant voor de Buurtcampus Amsterdam.**
 
 ## Epics
