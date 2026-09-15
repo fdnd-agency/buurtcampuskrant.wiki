@@ -30,12 +30,12 @@ Directus API Endpoints
 - https://fdnd-agency.directus.app/items/buurtcampuskrant_saved_stories
 
 ### Release candidate
-[Dev site](https://buurtcampuskrant.dev.fdnd.nl/)
-[Repository](https://github.com/fdnd-agency/buurtcampuskrant)  
+* [Dev site](https://buurtcampuskrant.dev.fdnd.nl/)
+* [Repository](https://github.com/fdnd-agency/buurtcampuskrant)  
 
 ### Sprint 11:Pleasurable UI
-[Prototype](https://pleasurable-ui-kcxp.onrender.com/)
-[Repository](https://github.com/IsaacEswa/pleasurable-ui)
+* [Prototype](https://pleasurable-ui-kcxp.onrender.com/)
+* [Repository](https://github.com/IsaacEswa/pleasurable-ui)
 
 <!--
 **Semester 2 - Data-Driven Web**
