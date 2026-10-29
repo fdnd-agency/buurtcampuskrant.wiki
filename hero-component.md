@@ -1,64 +1,122 @@
-Uitleg – Hero-component Buurtcampuskrant
+# Wiki – Hero-component Buurtcampuskrant
 
-1. Hoe heb ik de hero-component gemaakt?
-Ik ben begonnen met het bepalen van de belangrijkste onderdelen die nodig zijn om bezoekers kennis te laten maken met de Buurtcampuskrant. Ik heb gekozen voor een hoofdtitel, een introductietekst, een knop en een afbeelding.
+## 1. Wat is de hero-component?
 
-Vervolgens heb ik de structuur gemaakt met semantische HTML-elementen. De hero staat in een <section> binnen <main>. Voor de titel heb ik een <h1> gebruikt, voor de introductie een <p> en voor de knop een <a>-element. De afbeelding staat in een <img>-element.
+De hero-component is het eerste grote onderdeel van de website. Het doel is om bezoekers direct duidelijk te maken waar de Buurtcampuskrant over gaat.
 
-Daarna heb ik CSS toegevoegd om de component vorm te geven. Ik heb de kleuren, lettergroottes, afstanden en de positie van de tekst en afbeelding ingesteld. Vervolgens heb ik media queries gebruikt om de layout aan te passen aan verschillende schermformaten.
+De component bestaat uit:
+- Een hoofdtitel: *Verhalen van de buurt voor de buurt*.
+- Een korte introductietekst.
+- Een knop waarmee bezoekers naar de artikelen kunnen gaan.
+- Een afbeelding die de introductie visueel ondersteunt.
 
+## 2. Hoe heb ik de hero-component gebouwd?
 
+Ik heb de hero-component gemaakt met Svelte en HTML. Ik heb een `<section>` gebruikt om de inhoud bij elkaar te houden. Voor de titel heb ik een `<h1>` gebruikt en voor de introductie een `<p>`.
 
-2. Waarom heb ik voor deze HTML-structuur gekozen?
-Ik heb semantische HTML gebruikt, omdat de verschillende elementen hierdoor een duidelijke betekenis hebben. De <h1> maakt duidelijk wat het hoofdonderwerp van de pagina is. Het <p>-element bevat de introductietekst en het <a>-element zorgt ervoor dat bezoekers naar een andere plek op de pagina kunnen navigeren.
+De knop is een link naar het onderdeel met de artikelen. Hiervoor gebruik ik `href="#artikelen"`. Daardoor kan de bezoeker rechtstreeks naar het juiste gedeelte van de pagina gaan.
 
-Ik heb een <section> gebruikt om de onderdelen van de hero bij elkaar te houden. Hierdoor blijft de HTML-structuur overzichtelijk en kan ik de component gemakkelijker aanpassen.
+Voor de afbeelding gebruik ik een `<img>`-element. Ik heb ook alternatieve tekst toegevoegd met het `alt`-attribuut, zodat de afbeelding toegankelijker is voor bezoekers die een schermlezer gebruiken.
 
+## 3. Hoe heb ik de styling gemaakt?
 
-3. Waarom heb ik deze vormgeving gekozen?
-Ik heb de kleuren van de Buurtcampuskrant gebruikt om de hero te laten aansluiten bij de huisstijl. De achtergrondkleur #F5EBDF zorgt voor een rustige basis, de donkerblauwe kleur #303A6D gebruik ik voor de tekst en de oranje kleur #EA5B0D laat de knop extra opvallen.
+Voor de styling gebruik ik CSS. Ik heb de kleuren afgestemd op de huisstijl van de Buurtcampuskrant:
 
-Voor de titel heb ik een groot lettertype gekozen, zodat deze direct de aandacht trekt. De introductietekst is kleiner gehouden, zodat er een duidelijk verschil is tussen de belangrijkste boodschap en de aanvullende informatie.
+- **Oranje (`#EA5B0D`)** voor de knop.
+- **Lichtbeige (`#F5EBDF`)** voor de achtergrond van de hero.
+- **Donkerblauw (`#303A6D`)** voor de tekst.
 
-De afbeelding ondersteunt de tekst visueel en maakt de hero aantrekkelijker voor bezoekers.
+Ik gebruik CSS Grid om de tekst en afbeelding naast of onder elkaar te plaatsen. Ook gebruik ik `clamp()` voor de titel, zodat de lettergrootte zich geleidelijk kan aanpassen aan de beschikbare ruimte.
 
+De afbeelding heeft een maximale breedte van 380 pixels. Hierdoor neemt de afbeelding niet onnodig veel ruimte in en blijft er voldoende ruimte over voor de tekst.
 
+## 4. Responsive design en Container Queries
 
-4. Waarom heb ik CSS Grid en media queries gebruikt?
-Ik heb CSS Grid gebruikt om de tekst en afbeelding naast elkaar te plaatsen op grotere schermen. Op kleinere schermen gebruik ik één kolom, zodat de onderdelen onder elkaar staan en voldoende ruimte krijgen.
+Ik heb CSS Container Queries toegevoegd om de indeling van de hero-component aan te passen aan de beschikbare breedte van de component zelf.
 
-Mijn CSS is mobile-first opgebouwd. Dat betekent dat ik eerst de basisstijl voor kleinere schermen heb gemaakt. Met @media (min-width: 701px) verander ik de layout naar twee kolommen. Met @media (min-width: 1000px) pas ik de padding van de header aan.
+### Wat zijn Container Queries?
 
-Ik heb voor deze aanpak gekozen omdat de hero op verschillende schermformaten overzichtelijk moet blijven en niet alleen voor desktop ontworpen mag zijn.
+Een Container Query is een CSS-functie waarmee je de styling van elementen kunt aanpassen op basis van de breedte van een bovenliggende container.
 
+Dit verschilt van een Media Query. Een Media Query kijkt meestal naar de afmetingen of eigenschappen van het scherm. Een Container Query kijkt naar de beschikbare ruimte van een specifieke container.
 
+### Hoe heb ik Container Queries toegepast?
 
-5. Waarom heb ik clamp() en aspect-ratio gebruikt?
-Voor de titel heb ik clamp() gebruikt om de lettergrootte flexibel te maken. De tekst kan daardoor meegroeien met de schermbreedte, maar blijft binnen de ingestelde minimum- en maximumgrootte.
+Eerst maak ik een container met `container-type: inline-size` en `container-name: hero`. Hiermee geef ik aan dat CSS de breedte van deze container mag gebruiken om te bepalen welke styling wordt toegepast.
 
-Voor de afbeelding heb ik aspect-ratio gebruikt om de verhouding van het afbeeldingskader te bepalen. Met object-fit: cover vult de afbeelding het kader zonder vervormd te worden. Hierdoor kan de afbeelding zich aanpassen aan de beschikbare ruimte.
+Vervolgens gebruik ik een Container Query:
 
+```css
+.hero-container {
+  container-type: inline-size;
+  container-name: hero;
+}
+```
 
+Daarna kan ik met `@container` bepalen hoe de hero eruitziet wanneer er voldoende ruimte beschikbaar is:
 
-6. Hoe heb ik rekening gehouden met toegankelijkheid?
-Ik heb de afbeelding een alt-tekst gegeven, zodat de inhoud ervan ook beschreven wordt voor mensen die een schermlezer gebruiken. De knop heeft een :focus-visible-stijl, zodat toetsenbordgebruikers kunnen zien welk element de focus heeft.
+```css
+@container hero (min-width: 650px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+    gap: 3rem;
+    padding: 5rem 8%;
+  }
 
-Ook heb ik prefers-reduced-motion gebruikt om rekening te houden met bezoekers die minder beweging willen. De pijl in de knop is decoratief en heeft daarom aria-hidden="true".
+  .hero h1 {
+    font-size: clamp(2.5rem, 5vw, 5rem);
+  }
 
-Deze keuzes helpen om de component voor meer bezoekers bruikbaar te maken.
+  .hero-description {
+    font-size: 1.15rem;
+  }
+}
+```
 
+**Let op:** hiervoor moet de `.hero`-section binnen de `.hero-container` staan. Een container kan zichzelf niet met zijn eigen Container Query aanpassen. De query past de styling toe op elementen binnen de container.
 
+### Wat verandert er door de Container Query?
 
-7. Waarom heb ik de artikelen-sectie toegevoegd?
-De knop ‘Ontdek de buurten’ gebruikt href="#artikelen". In eerste instantie ontbrak er een element met id="artikelen". Daardoor was de bestemming van de knop nog niet aanwezig.
+Op smallere breedtes staan de tekst en afbeelding onder elkaar. Wanneer de container minimaal 650 pixels breed is, worden de tekst en afbeelding naast elkaar geplaatst. Ook krijgen de tekst, tussenruimte en padding meer ruimte.
 
-Ik heb dit opgelost door een artikelen-sectie toe te voegen met id="artikelen", een titel en een introductietekst. Hierdoor verwijst de knop nu naar een bestaande sectie. Later kan ik hier de artikelkaarten van de Buurtcampuskrant plaatsen.
+Ik heb daarnaast de tekst lager geplaatst met `top: 30px` en de afbeelding kleiner gemaakt met `max-width: 380px`. Hierdoor sluit de vormgeving beter aan bij het ontwerp dat ik wilde bereiken.
 
+## 5. Waarom heb ik Container Queries gebruikt?
 
+Ik heb voor Container Queries gekozen omdat ik wil dat de hero-component zich aanpast aan de ruimte die beschikbaar is, in plaats van alleen aan de breedte van het scherm.
 
-8. Wat heb ik hiervan geleerd?
-Ik heb geleerd hoe ik een hero-component kan opbouwen met semantische HTML en CSS. Ook heb ik geleerd waarom responsive design, toegankelijkheid en een duidelijke visuele hiërarchie belangrijk zijn bij het ontwerpen van een website.
+Dit is handig wanneer een component op verschillende plekken of in verschillende lay-outs wordt gebruikt. De beschikbare ruimte van de component kan namelijk verschillen, zelfs wanneer het scherm even breed blijft.
 
-Daarnaast heb ik geleerd dat ik niet alleen moet controleren of een component er goed uitziet, maar ook of de onderdelen daadwerkelijk werken. Een knop moet bijvoorbeeld naar een bestaande bestemming verwijzen.
+Container Queries helpen mij om componentgerichter te werken. Ik kan de hero-component daardoor flexibeler maken en beter laten aansluiten op verschillende schermindelingen.
 
-Door deze keuzes bewust te maken, kan ik mijn code beter uitleggen en gerichter verbeteringen uitvoeren.
+## 6. Toegankelijkheid en gebruiksvriendelijkheid
+
+Bij het bouwen van de hero-component heb ik rekening gehouden met toegankelijkheid:
+
+- Ik gebruik een duidelijke `<h1>` als hoofdtitel.
+- Ik gebruik een beschrijvende `alt`-tekst voor de afbeelding.
+- Ik gebruik `:focus-visible` zodat toetsenbordgebruikers kunnen zien welk element focus heeft.
+- Ik gebruik `prefers-reduced-motion` om rekening te houden met bezoekers die minder animatie willen.
+- Ik gebruik een duidelijke link waarmee bezoekers naar de artikelen kunnen gaan.
+
+## 7. Hoe kan ik controleren of het werkt?
+
+Ik kan de hero-component op verschillende breedtes testen en controleren of de indeling goed verandert.
+
+1. Open de website in de browser.
+2. Open de ontwikkelaarstools.
+3. Verklein en vergroot het beschikbare venster of de breedte van de container.
+4. Controleer of de tekst en afbeelding op smalle breedtes onder elkaar staan.
+5. Controleer of ze bij voldoende containerbreedte naast elkaar komen te staan.
+6. Controleer of de titel leesbaar blijft en de afbeelding niet buiten de container valt.
+7. Test de knop en de toetsenbordfocus.
+
+Een screenshot van de hero op een smalle en brede breedte kan als bewijs dienen in mijn wiki.
+
+## 8. Wat heb ik geleerd?
+
+Door deze component te bouwen heb ik geleerd hoe ik Svelte, semantische HTML en CSS kan combineren om een duidelijke introductie voor een website te maken.
+
+Daarnaast heb ik geleerd dat Media Queries en Container Queries verschillende doelen hebben. Media Queries zijn handig voor aanpassingen op basis van het scherm, terwijl Container Queries de styling kunnen aanpassen op basis van de beschikbare ruimte van een component.
+
+Hierdoor begrijp ik beter hoe ik componenten flexibel en responsive kan maken.
