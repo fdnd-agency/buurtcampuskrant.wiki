@@ -1,6 +1,7 @@
 We hebben de hele retrospect doorgenomen volgens de retromat behalve de eerste Check In - Amazon Review (#18) vanwege dat het niet duidelijk was, maar voor de rest hebben we het wel gedaan,
 
 **Gather Data - Mad Sad Glad (#7)**
+
 <img width="300" height="400" alt="IMG_300" src="https://github.com/user-attachments/assets/7410a539-e5c3-4ad2-b97c-52b2b44af51c" />
 
 
