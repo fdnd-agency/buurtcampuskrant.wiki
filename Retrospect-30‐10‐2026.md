@@ -1,6 +1,8 @@
 We hebben de hele retrospect doorgenomen volgens de retromat behalve de eerste Check In - Amazon Review (#18) vanwege dat het niet duidelijk was, maar voor de rest hebben we het wel gedaan,
 
 **Gather Data - Mad Sad Glad (#7)**
+<img width="3024" height="4032" alt="IMG_7393" src="https://github.com/user-attachments/assets/7410a539-e5c3-4ad2-b97c-52b2b44af51c" />
+
 
 Met de Mad sad glad gedeelte hebben we 3 papiers gebruikt en daar hebben we bij ieder eentje mad, eentje sad en eentje glad, Wat we glad zijn was dat we meer communiceerde vooral bij teams met de standup en dat we ook met elkaar besprokten wie wat voor opdr ging doen en dat we wisten wat we moesten doen.
 Bij mad waren we niet blij over hoe weining werk van code in de github issues hebben gepropt en dat vermindert de tempo en de sad gedeelte was dat we geen werk konden live zetten vanwege onze tempo en met hoe weinig code werk in de site hebben gestopt dus daar moeten we beter aan gaan werken en dat is hoe wij de tweede gedeelte van de retro hebben gedaan.
