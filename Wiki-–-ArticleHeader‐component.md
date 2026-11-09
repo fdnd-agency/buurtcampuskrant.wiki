@@ -25,14 +25,15 @@ In het component gebruik ik een <script>-element om de gegevens van het artikel 
 Met $props() maak ik de gegevens aanpasbaar. Hierdoor kan ik verschillende titels, auteurs, datums en buurtnamen aan de component doorgeven.
 
 Bijvoorbeeld:
-<script>
+
+```<script>
   let {
     title = 'Wij zitten in de haarvaten van de wijk',
     author = 'Buurtcampus',
     date = '6 november 2026',
     neighborhood = 'Nieuw-West'
   } = $props();
-</script>
+```</script>
 
 
 Hierdoor hoef ik niet voor ieder artikel een compleet nieuwe header te maken. Ik kan dezelfde component opnieuw gebruiken en alleen de gegevens aanpassen.
@@ -64,16 +65,16 @@ De component wordt vervolgens geïmporteerd in:
 src/routes/article/+page.svelte
 
 Bijvoorbeeld:
-<script>
+``` <script>
   import ArticleHeader from '../../lib/Component/ArticleHeader.svelte';
-</script>
+``` </script>
 
-<ArticleHeader
+``` <ArticleHeader
   title="Wij zitten in de haarvaten van de wijk"
   author="Buurtcampus"
   date="6 november 2026"
   neighborhood="Nieuw-West"
-/>
+``` />
 
 
 Hierdoor blijft de code overzichtelijk en kan ik de ArticleHeader op meerdere artikelpagina's gebruiken.
