@@ -1,4 +1,7 @@
-**1. Wat is de ArticleHeader-component?**
+# Wiki – Hero-component Buurtcampuskrant
+
+## **1. Wat is de ArticleHeader-component?**
+
 De ArticleHeader-component is het bovenste gedeelte van een individuele artikelpagina. Het doel is om bezoekers direct informatie te geven over het artikel dat ze gaan lezen.
 
 De component bestaat uit:
@@ -10,7 +13,7 @@ De component bestaat uit:
 De component zorgt ervoor dat bezoekers direct kunnen zien waar het artikel over gaat en wie het heeft geschreven.
 
 
-**2. Hoe heb ik de ArticleHeader-component gebouwd?**
+## **2. Hoe heb ik de ArticleHeader-component gebouwd?**
 
 
 Ik heb de ArticleHeader-component gemaakt met Svelte en HTML. Hiervoor heb ik een apart componentbestand aangemaakt:
@@ -41,7 +44,7 @@ Voor de HTML gebruik ik onder andere:
 - <p> voor de auteur en publicatiedatum.
 
 
-**3. Hoe heb ik de styling gemaakt?**
+## **3. Hoe heb ik de styling gemaakt?**
 
 Voor de styling gebruik ik CSS. Ik heb de kleuren afgestemd op de bestaande huisstijl van de Buurtcampuskrant.
 - Donkerblauw (#303A6D) voor de tekst.
@@ -51,7 +54,7 @@ Ik heb de onderdelen zo gestyled dat de titel duidelijk opvalt en de informatie 
 
 Ook heb ik aandacht besteed aan de tussenruimte, lettergroottes en uitlijning. Hierdoor sluit de ArticleHeader aan bij de krantachtige vormgeving van de website.
 
-**4. Hoe heb ik de component herbruikbaar gemaakt?**
+## **4. Hoe heb ik de component herbruikbaar gemaakt?**
 
 
 Een belangrijk onderdeel van Svelte is dat je onderdelen van een website kunt opdelen in losse componenten.
@@ -75,7 +78,7 @@ Bijvoorbeeld:
 
 Hierdoor blijft de code overzichtelijk en kan ik de ArticleHeader op meerdere artikelpagina's gebruiken.
 
-**5. Waarom heb ik een aparte component gemaakt?**
+## **5. Waarom heb ik een aparte component gemaakt?**
 
 
 Ik heb gekozen voor een aparte ArticleHeader-component omdat de artikelkop een zelfstandig onderdeel van de website is.
@@ -89,7 +92,7 @@ Dit maakt mijn code:
 - Consistenter tussen verschillende artikelen.
 
 
-**6. Toegankelijkheid en gebruiksvriendelijkheid**
+## **6. Toegankelijkheid en gebruiksvriendelijkheid**
 
 Bij het bouwen van de ArticleHeader heb ik rekening gehouden met toegankelijkheid:
 - Ik gebruik een <header> om de artikelinformatie te groeperen.
@@ -99,7 +102,7 @@ Bij het bouwen van de ArticleHeader heb ik rekening gehouden met toegankelijkhei
 - Ik zorg voor voldoende contrast tussen de tekst en achtergrond.
 - Ik gebruik een duidelijke structuur zodat bezoekers met een schermlezer de informatie gemakkelijker kunnen begrijpen.
 
-**7. Hoe kan ik controleren of het werkt?**
+## **7. Hoe kan ik controleren of het werkt?**
 
 
 Ik kan de ArticleHeader testen door de artikelpagina in de browser te openen.
@@ -111,7 +114,7 @@ Ik kan de ArticleHeader testen door de artikelpagina in de browser te openen.
 6. Gebruik het toetsenbord om te controleren of de teruglink bereikbaar en bedienbaar is.
 7. Gebruik een screenreader om te controleren of de koppen en artikelinformatie logisch worden voorgelezen.
 
-**8. Wat heb ik geleerd?**
+## **8. Wat heb ik geleerd?**
 
 Door deze component te bouwen heb ik geleerd hoe ik met Svelte een herbruikbaar onderdeel kan maken.
 
