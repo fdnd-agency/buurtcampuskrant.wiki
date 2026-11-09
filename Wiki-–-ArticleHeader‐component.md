@@ -1,126 +1,26 @@
-# Wiki – Hero-component Buurtcampuskrant
-
-## **1. Wat is de ArticleHeader-component?**
-
-De ArticleHeader-component is het bovenste gedeelte van een individuele artikelpagina. Het doel is om bezoekers direct informatie te geven over het artikel dat ze gaan lezen.
-
-De component bestaat uit:
-- Een teruglink naar het artikelenarchief.
-- De naam van de buurt waarin het artikel is gepubliceerd.
-- De titel van het artikel.
-- De naam van de auteur.
-- De publicatiedatum.
-De component zorgt ervoor dat bezoekers direct kunnen zien waar het artikel over gaat en wie het heeft geschreven.
-
-
-## **2. Hoe heb ik de ArticleHeader-component gebouwd?**
-
-
-Ik heb de ArticleHeader-component gemaakt met Svelte en HTML. Hiervoor heb ik een apart componentbestand aangemaakt:
-
-src/lib/Component/ArticleHeader.svelte
-
-In het component gebruik ik een <script>-element om de gegevens van het artikel te beheren.
-
-Met $props() maak ik de gegevens aanpasbaar. Hierdoor kan ik verschillende titels, auteurs, datums en buurtnamen aan de component doorgeven.
-
-Bijvoorbeeld:
-
-```<script>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1><span>Wiki – ArticleHeader-component Buurtcampuskrant</span></h1><h2><span>1. Wat is de ArticleHeader-component?</span></h2><p><span>De ArticleHeader-component is het bovenste gedeelte van een individuele artikelpagina. Het doel is om bezoekers direct informatie te geven over het artikel dat ze gaan lezen.</span></p><p><span>De component bestaat uit:</span></p><ul><li><p><span>Een teruglink naar het artikelenarchief.</span></p></li><li><p><span>De naam van de buurt waarin het artikel is gepubliceerd.</span></p></li><li><p><span>De titel van het artikel.</span></p></li><li><p><span>De naam van de auteur.</span></p></li><li><p><span>De publicatiedatum.</span></p></li></ul><p><span>De component zorgt ervoor dat bezoekers direct kunnen zien waar het artikel over gaat en wie het heeft geschreven.</span></p><h2><span>2. Hoe heb ik de ArticleHeader-component gebouwd?</span></h2><p><span>Ik heb de ArticleHeader-component gemaakt met Svelte en HTML. Hiervoor heb ik een apart componentbestand aangemaakt:</span></p><p><code><span>src/lib/Component/ArticleHeader.svelte</span></code></p><p><span>In het component gebruik ik een </span><code><span>&lt;script&gt;</span></code><span>-element om de gegevens van het artikel te beheren.</span></p><p><span>Met </span><code><span>$props()</span></code><span> maak ik de gegevens aanpasbaar. Hierdoor kan ik verschillende titels, auteurs, datums en buurtnamen aan de component doorgeven.</span></p><p><strong><span>Voorbeeld van de code:</span></strong></p><pre><code><span>&lt;script&gt;
   let {
     title = 'Wij zitten in de haarvaten van de wijk',
     author = 'Buurtcampus',
     date = '6 november 2026',
     neighborhood = 'Nieuw-West'
   } = $props();
-```</script>
+&lt;/script&gt;</span></code></pre><p><span>Hierdoor hoef ik niet voor ieder artikel een compleet nieuwe header te maken. Ik kan dezelfde component opnieuw gebruiken en alleen de gegevens aanpassen.</span></p><p><span>Voor de HTML gebruik ik onder andere:</span></p><ul><li><p><code><span>&lt;header&gt;</span></code><span> om de artikelkop bij elkaar te houden.</span></p></li><li><p><code><span>&lt;a&gt;</span></code><span> voor de teruglink naar het archief.</span></p></li><li><p><code><span>&lt;h1&gt;</span></code><span> voor de hoofdtitel van het artikel.</span></p></li><li><p><code><span>&lt;p&gt;</span></code><span> voor de auteur en publicatiedatum.</span></p></li></ul><h2><span>3. Hoe heb ik de styling gemaakt?</span></h2><p><span>Voor de styling gebruik ik CSS. Ik heb de kleuren afgestemd op de bestaande huisstijl van de Buurtcampuskrant.</span></p>
+Kleur | Toepassing
+-- | --
+Donkerblauw (#303A6D) | De tekst
+Oranje (#EA5B0D) | Accenten en interactieve onderdelen
+Lichtbeige (#F5EBDF) | Achtergrondkleur
 
-
-Hierdoor hoef ik niet voor ieder artikel een compleet nieuwe header te maken. Ik kan dezelfde component opnieuw gebruiken en alleen de gegevens aanpassen.
-
-Voor de HTML gebruik ik onder andere:
-- <header> om de artikelkop bij elkaar te houden.
-- <a> voor de teruglink naar het archief.
-- <h1> voor de hoofdtitel van het artikel.
-- <p> voor de auteur en publicatiedatum.
-
-
-## **3. Hoe heb ik de styling gemaakt?**
-
-Voor de styling gebruik ik CSS. Ik heb de kleuren afgestemd op de bestaande huisstijl van de Buurtcampuskrant.
-- Donkerblauw (#303A6D) voor de tekst.
-- Oranje (#EA5B0D) voor accenten en interactieve onderdelen.
-- Lichtbeige (#F5EBDF) als achtergrondkleur.
-Ik heb de onderdelen zo gestyled dat de titel duidelijk opvalt en de informatie over de auteur, datum en buurt goed leesbaar blijft.
-
-Ook heb ik aandacht besteed aan de tussenruimte, lettergroottes en uitlijning. Hierdoor sluit de ArticleHeader aan bij de krantachtige vormgeving van de website.
-
-## **4. Hoe heb ik de component herbruikbaar gemaakt?**
-
-
-Een belangrijk onderdeel van Svelte is dat je onderdelen van een website kunt opdelen in losse componenten.
-Ik heb de ArticleHeader daarom losgemaakt van de volledige artikelpagina.
-De component wordt vervolgens geïmporteerd in:
-
-src/routes/article/+page.svelte
-
-Bijvoorbeeld:
-``` <script>
+<p><span>Ik heb de onderdelen zo gestyled dat de titel duidelijk opvalt en de informatie over de auteur, publicatiedatum en buurt goed leesbaar blijft.</span></p><p><span>Ook heb ik aandacht besteed aan de tussenruimte, lettergroottes en uitlijning. Hierdoor sluit de ArticleHeader aan bij de krantachtige vormgeving van de website.</span></p><h2><span>4. Hoe heb ik de component herbruikbaar gemaakt?</span></h2><p><span>Een belangrijk onderdeel van Svelte is dat je onderdelen van een website kunt opdelen in losse componenten.</span></p><p><span>Ik heb de ArticleHeader daarom losgemaakt van de volledige artikelpagina.</span></p><p><span>De component wordt vervolgens geïmporteerd in:</span></p><p><code><span>src/routes/article/+page.svelte</span></code></p><p><strong><span>De component importeren:</span></strong></p><pre><code><span>&lt;script&gt;
   import ArticleHeader from '../../lib/Component/ArticleHeader.svelte';
-``` </script>
-
-``` <ArticleHeader
+&lt;/script&gt;</span></code></pre><p><strong><span>De component gebruiken:</span></strong></p><pre><code><span>&lt;ArticleHeader
   title="Wij zitten in de haarvaten van de wijk"
   author="Buurtcampus"
   date="6 november 2026"
   neighborhood="Nieuw-West"
-``` />
-
-
-Hierdoor blijft de code overzichtelijk en kan ik de ArticleHeader op meerdere artikelpagina's gebruiken.
-
-## **5. Waarom heb ik een aparte component gemaakt?**
-
-
-Ik heb gekozen voor een aparte ArticleHeader-component omdat de artikelkop een zelfstandig onderdeel van de website is.
-
-Wanneer ik de titel, auteur of datum wil aanpassen, kan ik dit doen via de props. Ik hoef daardoor niet steeds dezelfde HTML-structuur opnieuw te schrijven.
-
-Dit maakt mijn code:
-- Overzichtelijker.
-- Herbruikbaarder.
-- Makkelijker te onderhouden.
-- Consistenter tussen verschillende artikelen.
-
-
-## **6. Toegankelijkheid en gebruiksvriendelijkheid**
-
-Bij het bouwen van de ArticleHeader heb ik rekening gehouden met toegankelijkheid:
-- Ik gebruik een <header> om de artikelinformatie te groeperen.
-- Ik gebruik een <h1> voor de belangrijkste titel van de pagina.
-- Ik gebruik een <a>-element voor de teruglink, zodat deze met het toetsenbord te bedienen is.
-- Ik gebruik een beschrijvende tekst voor de teruglink.
-- Ik zorg voor voldoende contrast tussen de tekst en achtergrond.
-- Ik gebruik een duidelijke structuur zodat bezoekers met een schermlezer de informatie gemakkelijker kunnen begrijpen.
-
-## **7. Hoe kan ik controleren of het werkt?**
-
-
-Ik kan de ArticleHeader testen door de artikelpagina in de browser te openen.
-1. Open de website in de browser.
-2. Ga naar de artikelpagina via /article.
-3. Controleer of de titel, auteur, datum en buurt correct worden weergegeven.
-4. Controleer of de teruglink naar het archief werkt.
-5. Verklein en vergroot het browservenster om de responsive vormgeving te controleren.
-6. Gebruik het toetsenbord om te controleren of de teruglink bereikbaar en bedienbaar is.
-7. Gebruik een screenreader om te controleren of de koppen en artikelinformatie logisch worden voorgelezen.
-
-## **8. Wat heb ik geleerd?**
-
-Door deze component te bouwen heb ik geleerd hoe ik met Svelte een herbruikbaar onderdeel kan maken.
-
-Ik heb geleerd hoe $props() werkt en hoe ik gegevens vanuit een pagina kan doorgeven aan een component. Hierdoor kan ik dezelfde ArticleHeader gebruiken voor verschillende artikelen zonder steeds dezelfde HTML opnieuw te schrijven.
-
-Daarnaast heb ik geleerd hoe ik een artikelkop semantisch kan opbouwen met HTML-elementen zoals <header>, <h1>, <p> en <a>.
-
-Dit helpt mij om mijn website overzichtelijker, toegankelijker en makkelijker te onderhouden te maken.
+/&gt;</span></code></pre><p><span>Hierdoor blijft de code overzichtelijk en kan ik de ArticleHeader op meerdere artikelpagina's gebruiken.</span></p><h3><span>Wat zijn Props?</span></h3><p><span>Props zijn gegevens die je vanuit een bovenliggende pagina of component doorgeeft aan een andere component.</span></p><p><span>In mijn ArticleHeader gebruik ik </span><code><span>$props()</span></code><span> om deze gegevens te ontvangen.</span></p><p><span>Hierdoor kan ik bijvoorbeeld de titel, auteur, datum en buurt aanpassen zonder de volledige component opnieuw te schrijven.</span></p><h2><span>5. Waarom heb ik een aparte component gemaakt?</span></h2><p><span>Ik heb gekozen voor een aparte ArticleHeader-component omdat de artikelkop een zelfstandig onderdeel van de website is.</span></p><p><span>Wanneer ik de titel, auteur of datum wil aanpassen, kan ik dit doen via de props. Ik hoef daardoor niet steeds dezelfde HTML-structuur opnieuw te schrijven.</span></p><p><span>Dit maakt mijn code:</span></p><ul><li><p><span>Overzichtelijker.</span></p></li><li><p><span>Herbruikbaarder.</span></p></li><li><p><span>Makkelijker te onderhouden.</span></p></li><li><p><span>Consistenter tussen verschillende artikelen.</span></p></li></ul><h2><span>6. Toegankelijkheid en gebruiksvriendelijkheid</span></h2><p><span>Bij het bouwen van de ArticleHeader heb ik rekening gehouden met toegankelijkheid:</span></p><ul><li><p><span>Ik gebruik een </span><code><span>&lt;header&gt;</span></code><span> om de artikelinformatie te groeperen.</span></p></li><li><p><span>Ik gebruik een </span><code><span>&lt;h1&gt;</span></code><span> voor de belangrijkste titel van de pagina.</span></p></li><li><p><span>Ik gebruik een </span><code><span>&lt;a&gt;</span></code><span>-element voor de teruglink, zodat deze met het toetsenbord te bedienen is.</span></p></li><li><p><span>Ik gebruik een beschrijvende tekst voor de teruglink.</span></p></li><li><p><span>Ik zorg voor voldoende contrast tussen de tekst en achtergrond.</span></p></li><li><p><span>Ik gebruik een duidelijke structuur zodat bezoekers met een schermlezer de informatie gemakkelijker kunnen begrijpen.</span></p></li></ul><h2><span>7. Hoe kan ik controleren of het werkt?</span></h2><p><span>Ik kan de ArticleHeader testen door de artikelpagina in de browser te openen.</span></p><p><strong><span>Teststappen:</span></strong></p><ol start="1"><li><p><span>Open de website in de browser.</span></p></li><li><p><span>Ga naar de artikelpagina via </span><code><span>/article</span></code><span>.</span></p></li><li><p><span>Controleer of de titel, auteur, datum en buurt correct worden weergegeven.</span></p></li><li><p><span>Controleer of de teruglink naar het archief werkt.</span></p></li><li><p><span>Verklein en vergroot het browservenster om de responsive vormgeving te controleren.</span></p></li><li><p><span>Gebruik het toetsenbord om te controleren of de teruglink bereikbaar en bedienbaar is.</span></p></li><li><p><span>Gebruik een screenreader om te controleren of de koppen en artikelinformatie logisch worden voorgelezen.</span></p></li></ol><p><span>Een screenshot van de ArticleHeader op de artikelpagina kan als bewijs dienen in mijn wiki.</span></p><h2><span>8. Wat heb ik geleerd?</span></h2><p><span>Door deze component te bouwen heb ik geleerd hoe ik met Svelte een herbruikbaar onderdeel kan maken.</span></p><p><span>Ik heb geleerd hoe </span><code><span>$props()</span></code><span> werkt en hoe ik gegevens vanuit een pagina kan doorgeven aan een component. Hierdoor kan ik dezelfde ArticleHeader gebruiken voor verschillende artikelen zonder steeds dezelfde HTML opnieuw te schrijven.</span></p><p><span>Daarnaast heb ik geleerd hoe ik een artikelkop semantisch kan opbouwen met HTML-elementen zoals </span><code><span>&lt;header&gt;</span></code><span>, </span><code><span>&lt;h1&gt;</span></code><span>, </span><code><span>&lt;p&gt;</span></code><span> en </span><code><span>&lt;a&gt;</span></code><span>.</span></p><p><span>Dit helpt mij om mijn website overzichtelijker, toegankelijker en makkelijker te onderhouden te maken.</span></p></body></html><!--EndFragment-->
+</body>
+</html>
