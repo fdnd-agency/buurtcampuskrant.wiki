@@ -14,7 +14,15 @@ Donkerblauw (#303A6D) | De tekst
 Oranje (#EA5B0D) | Accenten en interactieve onderdelen
 Lichtbeige (#F5EBDF) | Achtergrondkleur
 
-<p><span>Ik heb de onderdelen zo gestyled dat de titel duidelijk opvalt en de informatie over de auteur, publicatiedatum en buurt goed leesbaar blijft.</span></p><p><span>Ook heb ik aandacht besteed aan de tussenruimte, lettergroottes en uitlijning. Hierdoor sluit de ArticleHeader aan bij de krantachtige vormgeving van de website.</span></p><h2><span>4. Hoe heb ik de component herbruikbaar gemaakt?</span></h2><p><span>Een belangrijk onderdeel van Svelte is dat je onderdelen van een website kunt opdelen in losse componenten.</span></p><p><span>Ik heb de ArticleHeader daarom losgemaakt van de volledige artikelpagina.</span></p><p><span>De component wordt vervolgens geïmporteerd in:</span></p><p><code><span>src/routes/article/+page.svelte</span></code></p><p><strong><span>De component importeren:</span></strong></p><pre><code><span>&lt;script&gt;
+<p><span>Ik heb de onderdelen zo gestyled dat de titel duidelijk opvalt en de informatie over de auteur, publicatiedatum en buurt goed leesbaar blijft.</span></p><p><span>Ook heb ik aandacht besteed aan de tussenruimte, lettergroottes en uitlijning. ### Papiergevoel en krantachtige vormgeving
+
+Bij het ontwerpen van de ArticleHeader heb ik rekening gehouden met de krantachtige uitstraling van de Buurtcampuskrant.
+
+De lichtbeige achtergrondkleur (`#F5EBDF`) zorgt voor een warme uitstraling die doet denken aan krantenpapier. De duidelijke artikeltitel en de indeling van de auteur, publicatiedatum en buurt zorgen voor een redactionele uitstraling.
+
+Ik wil onderzoeken hoe ik dit papiergevoel verder kan versterken met een subtiele papiertextuur, passende typografie en scheidingslijnen.
+
+Hierbij wil ik de bestaande huisstijl behouden en zorgen dat de artikelinformatie goed leesbaar blijft. Hierdoor sluit de ArticleHeader aan bij de krantachtige vormgeving van de website.</span></p><h2><span>4. Hoe heb ik de component herbruikbaar gemaakt?</span></h2><p><span>Een belangrijk onderdeel van Svelte is dat je onderdelen van een website kunt opdelen in losse componenten.</span></p><p><span>Ik heb de ArticleHeader daarom losgemaakt van de volledige artikelpagina.</span></p><p><span>De component wordt vervolgens geïmporteerd in:</span></p><p><code><span>src/routes/article/+page.svelte</span></code></p><p><strong><span>De component importeren:</span></strong></p><pre><code><span>&lt;script&gt;
   import ArticleHeader from '../../lib/Component/ArticleHeader.svelte';
 &lt;/script&gt;</span></code></pre><p><strong><span>De component gebruiken:</span></strong></p><pre><code><span>&lt;ArticleHeader
   title="Wij zitten in de haarvaten van de wijk"
