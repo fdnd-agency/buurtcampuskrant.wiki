@@ -1,10 +1,10 @@
 # Multiple tests
 Below you'll see the contents of this page:
-* Accessibility and Progressive Enhancement test
-* Performance test
-*  
-* Device test
-* 
+- [Accessibility test and Progressive Enhancement test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component#accessibility-and-progressive-enhancement-test)
+- [Performance test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component#performance-test)
+- [Responsive Design test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component/_edit#responsive-test)
+- [Device test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component#device-test)
+- [Browser test]()
 
 ## Accessibility and Progressive Enhancement test
 I did a tab key tests and I'm able to navigate. Even when CSS and JavaScript doesn't work:
@@ -82,6 +82,18 @@ Desktop:
    
 Mobile:   
 <img width="547" height="810" alt="image" src="https://github.com/user-attachments/assets/5a5933af-abaa-4128-886d-f16bf9ce89d0" />
+   
+   
+## Responsive test
+
+It looks like this from desktop to Mobile:   
+<img width="610,5" height="102" alt="image" src="https://github.com/user-attachments/assets/322c1ccd-4290-4382-86f8-a625c0d05d7b" />   
+<img width="455" height="100" alt="image" src="https://github.com/user-attachments/assets/5f6dd68f-d166-4b02-add7-3e82350aa97e" />   
+<img width="393,5" height="100" alt="image" src="https://github.com/user-attachments/assets/4649468f-7820-4aad-9240-10ade5c2695c" />   
+<img width="348" height="100" alt="image" src="https://github.com/user-attachments/assets/b6bec704-97cf-48ff-8556-43b506a8cb9f" />   
+<img width="333,5" height="151,5" alt="image" src="https://github.com/user-attachments/assets/f597903e-ee62-418d-aa6b-9e48f041d378" />   
+<img width="262" height="151,5" alt="image" src="https://github.com/user-attachments/assets/3fd39981-eaa3-4dcb-ab33-ac23e34977a4" />   
+<img width="183" height="151,5" alt="image" src="https://github.com/user-attachments/assets/2c1d0b79-2f8e-426f-8b53-4d9f76646ae4" />   
 
 
 
@@ -96,3 +108,12 @@ It looks like this per districts:
    
    
 ## Browser test
+
+### Safari
+The hover css feature works but what doesn't work is `tab` navigation:   
+<img width="2128" height="450" alt="image" src="https://github.com/user-attachments/assets/442a8039-688e-422f-874f-b8ba78bc6466" />
+<img width="2128" height="450" alt="image" src="https://github.com/user-attachments/assets/26394cb7-a4f9-4d98-8a1c-3341b37fc0e0" />
+
+### Firefox
+Hover doesn't work and I think it is because of the nesting or because of my settings:   
+<img width="2700" height="568" alt="image" src="https://github.com/user-attachments/assets/47392625-247c-45ea-8559-a3bcc1da1580" />
