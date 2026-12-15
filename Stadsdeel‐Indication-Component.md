@@ -4,7 +4,7 @@ Below you'll see the contents of this page:
 - [Performance test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component#performance-test)
 - [Responsive Design test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component/_edit#responsive-test)
 - [Device test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component#device-test)
-- [Browser test]()
+- [Browser test](https://github.com/fdnd-agency/buurtcampuskrant/wiki/Stadsdeel%E2%80%90Indication-Component#browser-test)
 
 ## Accessibility and Progressive Enhancement test
 I did a tab key tests and I'm able to navigate. Even when CSS and JavaScript doesn't work:
