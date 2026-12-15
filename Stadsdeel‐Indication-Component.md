@@ -111,9 +111,9 @@ It looks like this per districts:
 
 ### Safari
 The hover css feature works but what doesn't work is `tab` navigation:   
-<img width="2128" height="450" alt="image" src="https://github.com/user-attachments/assets/442a8039-688e-422f-874f-b8ba78bc6466" />
-<img width="2128" height="450" alt="image" src="https://github.com/user-attachments/assets/26394cb7-a4f9-4d98-8a1c-3341b37fc0e0" />
+<img width="532" height="112,5" alt="image" src="https://github.com/user-attachments/assets/442a8039-688e-422f-874f-b8ba78bc6466" />
+<img width="532" height="112,5" alt="image" src="https://github.com/user-attachments/assets/26394cb7-a4f9-4d98-8a1c-3341b37fc0e0" />
 
 ### Firefox
 Hover doesn't work and I think it is because of the nesting or because of my settings:   
-<img width="2700" height="568" alt="image" src="https://github.com/user-attachments/assets/47392625-247c-45ea-8559-a3bcc1da1580" />
+<img width="675" height="142" alt="image" src="https://github.com/user-attachments/assets/47392625-247c-45ea-8559-a3bcc1da1580" />
